@@ -81,14 +81,26 @@ export default function AboutPage() {
               Leadership Details
             </Link>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
             {leadershipMembers.map((leader, idx) => (
-              <div
+              <Link
                 key={idx}
-                className="bg-off-white p-4 rounded-xl border border-gray-100 text-sm font-semibold text-navy"
+                href="/about/leadership"
+                className="bg-off-white p-4 rounded-2xl border border-gray-100 flex items-center gap-3 hover:border-teal/40 hover:bg-white transition-all"
               >
-                {leader.name}
-              </div>
+                <div className="relative w-12 h-12 rounded-xl overflow-hidden bg-white border border-gray-200 shrink-0">
+                  <Image
+                    src={leader.image}
+                    alt={leader.name}
+                    fill
+                    sizes="48px"
+                    className="object-cover object-top"
+                  />
+                </div>
+                <span className="text-sm font-semibold text-navy">
+                  {leader.name}
+                </span>
+              </Link>
             ))}
           </div>
         </section>
