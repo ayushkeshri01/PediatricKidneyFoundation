@@ -69,16 +69,16 @@ export default function Header() {
     <>
       <header className="sticky top-0 z-40 bg-white border-b border-gray-100 shadow-xs">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center h-18 sm:h-22 py-1.5">
+          <div className="flex justify-between items-center h-18 sm:h-20 gap-4">
             
             {/* Logo Area */}
-            <Link href="/" className="flex-shrink-0 flex items-center gap-2.5 sm:gap-3.5 group">
-              <div className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-xl overflow-hidden transition-transform duration-300 group-hover:scale-105 shrink-0 bg-white shadow-xs ring-1 ring-gray-100">
+            <Link href="/" className="flex-shrink-0 flex items-center gap-3 group">
+              <div className="relative w-12 h-12 sm:w-13 sm:h-13 rounded-xl overflow-hidden transition-transform duration-300 group-hover:scale-105 shrink-0 bg-white shadow-xs ring-1 ring-gray-100">
                 <Image
                   src="/logo.jpg"
                   alt="Pediatric Kidney Foundation"
                   fill
-                  sizes="56px"
+                  sizes="52px"
                   className="object-contain p-0.5"
                   priority
                 />
@@ -87,14 +87,55 @@ export default function Header() {
                 <span className="block text-navy font-extrabold text-xl sm:text-2xl leading-none uppercase tracking-tighter">
                   PKF
                 </span>
-                <span className="block text-[9px] sm:text-[10px] text-teal font-semibold uppercase tracking-wider sm:tracking-widest mt-1">
+                <span className="block text-[9px] sm:text-[10px] text-teal font-semibold uppercase tracking-wider mt-1 whitespace-nowrap">
                   Pediatric Kidney Foundation
                 </span>
               </div>
             </Link>
 
-            {/* Desktop Navigation */}
-            <nav className="hidden lg:flex space-x-6 items-center">
+            {/* Actions: Search, Donate & Hamburger Button */}
+            <div className="flex items-center gap-2.5 sm:gap-3 shrink-0">
+              {/* Search Button */}
+              <button
+                type="button"
+                onClick={() => setIsSearchOpen(true)}
+                className="p-2.5 text-gray-500 hover:text-navy transition-colors rounded-xl hover:bg-gray-100 cursor-pointer"
+                aria-label="Search website"
+                title="Search website"
+              >
+                <Search className="w-5 h-5" />
+              </button>
+
+              {/* Donate Button */}
+              <Link
+                href="/get-involved"
+                id="header-donate-btn"
+                className="bg-coral text-white px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold shadow-sm hover:brightness-110 active:scale-95 transition-all text-center inline-flex items-center gap-1.5 shrink-0"
+              >
+                <Heart className="w-4 h-4 fill-white" />
+                <span>Donate</span>
+              </Link>
+
+              {/* Hamburger Button for Mobile & Tablet */}
+              <button
+                type="button"
+                ref={menuButtonRef}
+                onClick={() => setIsMobileMenuOpen(true)}
+                className="lg:hidden p-2.5 rounded-xl text-gray-700 hover:text-navy hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-teal/30 cursor-pointer"
+                aria-label="Open mobile navigation menu"
+                aria-expanded={isMobileMenuOpen}
+                aria-controls="mobile-navigation-drawer"
+              >
+                <Menu className="w-6 h-6" />
+              </button>
+            </div>
+          </div>
+        </div>
+
+        {/* Desktop Navigation Bar */}
+        <div className="hidden lg:block border-t border-gray-100 bg-off-white/40">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav className="flex items-center justify-center gap-5 xl:gap-8 h-12 whitespace-nowrap">
               <Link
                 href="/"
                 id="nav-home-link"
@@ -257,43 +298,6 @@ export default function Header() {
                 Contact Us
               </Link>
             </nav>
-
-            {/* Actions: Search, Donate & Hamburger Button */}
-            <div className="flex items-center gap-2 sm:gap-3">
-              {/* Search Button */}
-              <button
-                type="button"
-                onClick={() => setIsSearchOpen(true)}
-                className="p-2 sm:p-2.5 text-gray-500 hover:text-navy transition-colors rounded-xl hover:bg-gray-100 cursor-pointer"
-                aria-label="Search website"
-                title="Search website"
-              >
-                <Search className="w-5 h-5" />
-              </button>
-
-              {/* Donate Button */}
-              <Link
-                href="/get-involved"
-                id="header-donate-btn"
-                className="bg-coral text-white px-4 sm:px-5 py-2 sm:py-2.5 rounded-xl text-xs sm:text-sm font-bold shadow-sm hover:brightness-110 active:scale-95 transition-all text-center inline-flex items-center gap-1.5 shrink-0"
-              >
-                <Heart className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-white" />
-                <span>Donate</span>
-              </Link>
-
-              {/* Hamburger Button for Mobile */}
-              <button
-                type="button"
-                ref={menuButtonRef}
-                onClick={() => setIsMobileMenuOpen(true)}
-                className="lg:hidden p-2 sm:p-2.5 rounded-xl text-gray-700 hover:text-navy hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-teal/30 cursor-pointer"
-                aria-label="Open mobile navigation menu"
-                aria-expanded={isMobileMenuOpen}
-                aria-controls="mobile-navigation-drawer"
-              >
-                <Menu className="w-6 h-6" />
-              </button>
-            </div>
           </div>
         </div>
       </header>
