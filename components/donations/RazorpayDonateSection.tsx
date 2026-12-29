@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import Script from 'next/script';
-import { Heart, ShieldCheck, AlertCircle, CheckCircle2, Loader2 } from 'lucide-react';
+import { Heart, AlertCircle, CheckCircle2, Loader2 } from 'lucide-react';
 
 interface RazorpaySuccessResponse {
   razorpay_payment_id: string;
@@ -212,10 +212,6 @@ export default function RazorpayDonateSection() {
           <p className="text-gray-600 text-sm sm:text-base leading-relaxed">
             Your contribution helps Pediatric Kidney Foundation support early diagnosis, treatment aid, and family support for children with kidney diseases.
           </p>
-          <div className="flex items-center gap-2 text-xs font-semibold text-teal bg-teal/10 px-3.5 py-2.5 rounded-xl w-fit">
-            <ShieldCheck className="w-4 h-4 shrink-0" />
-            <span>Secured by Razorpay Standard Checkout</span>
-          </div>
         </div>
 
         <div className="lg:col-span-7">
