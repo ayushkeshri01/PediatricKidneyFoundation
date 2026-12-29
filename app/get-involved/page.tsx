@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { User, Stethoscope, Building2, ArrowRight } from 'lucide-react';
 import Breadcrumbs from '@/components/shared/Breadcrumbs';
+import RazorpayDonateSection from '@/components/donations/RazorpayDonateSection';
 import { getInvolvedIntro, getInvolvedCategories } from '@/content/getInvolved';
 
 export const metadata = {
@@ -73,6 +74,9 @@ export default function GetInvolvedPage() {
             );
           })}
         </div>
+
+        {/* Razorpay Donation Checkout */}
+        <RazorpayDonateSection />
       </div>
     </div>
   );
