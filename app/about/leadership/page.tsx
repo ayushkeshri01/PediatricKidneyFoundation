@@ -30,23 +30,23 @@ export default function LeadershipPage() {
               key={idx}
               className="bg-white p-6 sm:p-8 rounded-3xl shadow-xs border border-gray-100 flex flex-col sm:flex-row items-start gap-6 hover:shadow-md transition-shadow"
             >
-              <div className="relative w-28 h-32 sm:w-32 sm:h-36 rounded-2xl overflow-hidden bg-off-white border border-gray-200 shrink-0">
-                <Image
-                  src={leader.image}
-                  alt={leader.name}
-                  fill
-                  sizes="(max-width: 640px) 112px, 128px"
-                  className="object-cover object-top"
-                />
-              </div>
-              <div className="flex-1">
-                <h2 className="text-xl sm:text-2xl font-bold text-navy mb-2">
-                  {leader.name}
-                </h2>
-                <p className="text-gray-700 leading-relaxed text-sm sm:text-base">
-                  {leader.bio}
-                </p>
-              </div>
+                <div className="relative w-28 sm:w-36 aspect-[3/4] rounded-2xl overflow-hidden bg-white border border-gray-200 shrink-0">
+                  <Image
+                    src={leader.image}
+                    alt={leader.name}
+                    fill
+                    sizes="(max-width: 640px) 112px, 144px"
+                    className="object-contain"
+                  />
+                </div>
+                <div className="flex-1">
+                  <h2 className="text-xl sm:text-2xl font-bold text-navy mb-2">
+                    {leader.name}
+                  </h2>
+                  <p className="text-gray-700 leading-relaxed text-sm sm:text-base">
+                    {leader.bio}
+                  </p>
+                </div>
             </article>
           ))}
         </div>

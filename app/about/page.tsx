@@ -88,18 +88,18 @@ export default function AboutPage() {
                 href="/about/leadership"
                 className="bg-off-white p-4 rounded-2xl border border-gray-100 flex items-center gap-3 hover:border-teal/40 hover:bg-white transition-all"
               >
-                <div className="relative w-12 h-12 rounded-xl overflow-hidden bg-white border border-gray-200 shrink-0">
-                  <Image
-                    src={leader.image}
-                    alt={leader.name}
-                    fill
-                    sizes="48px"
-                    className="object-cover object-top"
-                  />
-                </div>
-                <span className="text-sm font-semibold text-navy">
-                  {leader.name}
-                </span>
+                  <div className="relative w-12 aspect-[3/4] rounded-xl overflow-hidden bg-white border border-gray-200 shrink-0">
+                    <Image
+                      src={leader.image}
+                      alt={leader.name}
+                      fill
+                      sizes="48px"
+                      className="object-contain"
+                    />
+                  </div>
+                  <span className="text-sm font-semibold text-navy">
+                    {leader.name}
+                  </span>
               </Link>
             ))}
           </div>
