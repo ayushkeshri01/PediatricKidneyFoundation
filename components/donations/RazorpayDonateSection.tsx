@@ -293,7 +293,7 @@ export default function RazorpayDonateSection() {
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 <div>
                   <label htmlFor="donor-name" className="block text-xs font-bold uppercase tracking-wider text-navy mb-1.5">
-                    Name (Optional)
+                    Name
                   </label>
                   <input
                     id="donor-name"
@@ -307,7 +307,7 @@ export default function RazorpayDonateSection() {
                 </div>
                 <div>
                   <label htmlFor="donor-email" className="block text-xs font-bold uppercase tracking-wider text-navy mb-1.5">
-                    Email (Optional)
+                    Email
                   </label>
                   <input
                     id="donor-email"
@@ -321,7 +321,7 @@ export default function RazorpayDonateSection() {
                 </div>
                 <div>
                   <label htmlFor="donor-phone" className="block text-xs font-bold uppercase tracking-wider text-navy mb-1.5">
-                    Phone (Optional)
+                    Phone
                   </label>
                   <input
                     id="donor-phone"

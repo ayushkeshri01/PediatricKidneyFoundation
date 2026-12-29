@@ -108,7 +108,7 @@ export default function Header() {
 
               {/* Donate Button */}
               <Link
-                href="/get-involved"
+                href="/donate"
                 id="header-donate-btn"
                 className="bg-coral text-white px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold shadow-sm hover:brightness-110 active:scale-95 transition-all text-center inline-flex items-center gap-1.5 shrink-0"
               >

@@ -40,7 +40,7 @@ export default function HomeHero() {
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
-                href="/get-involved"
+                href="/donate"
                 id="hero-cta-donate-link"
                 className="bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/25 text-white px-5 sm:px-6 py-3 rounded-xl font-bold text-center active:scale-95 transition-all inline-flex items-center justify-center gap-2 text-sm cursor-pointer"
               >
