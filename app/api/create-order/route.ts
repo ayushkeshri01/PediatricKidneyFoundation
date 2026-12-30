@@ -5,6 +5,7 @@ type CreateOrderBody = {
   amount?: number;
   currency?: string;
   receipt?: string;
+  notes?: Record<string, string>;
 };
 
 export async function POST(request: Request) {
@@ -45,7 +46,8 @@ export async function POST(request: Request) {
     const order = await razorpay.orders.create({
       amount,
       currency,
-      receipt
+      receipt,
+      notes: body.notes
     });
 
     return NextResponse.json({
